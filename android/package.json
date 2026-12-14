@@ -1,0 +1,60 @@
+{
+  "name": "case-android",
+  "main": "expo-router/entry",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "APP_VARIANT=development expo start --dev-client --lan --scheme caseandroid-dev",
+    "start:dev": "APP_VARIANT=development expo start --dev-client --lan --scheme caseandroid-dev",
+    "android": "APP_VARIANT=development expo run:android --variant debug --app-id org.example.caseandroid.dev --device",
+    "android:dev": "APP_VARIANT=development expo run:android --variant debug --app-id org.example.caseandroid.dev --device",
+    "android:prod": "APP_VARIANT=production expo run:android --variant release --app-id org.example.caseandroid --device",
+    "prebuild:android": "APP_VARIANT=development expo prebuild --platform android",
+    "typecheck": "tsc --noEmit",
+    "ios": "expo run:ios",
+    "test": "node --test \"**/*.node-test.mjs\" \"services/**/*.test.js\""
+  },
+  "dependencies": {
+    "@config-plugins/react-native-webrtc": "15.0.2",
+    "@expo/vector-icons": "^15.0.3",
+    "expo": "~58.1.3",
+    "expo-asset": "~58.0.20",
+    "expo-audio": "~58.0.11",
+    "expo-constants": "~58.0.15",
+    "expo-dev-client": "~58.0.18",
+    "expo-file-system": "~58.0.13",
+    "expo-font": "~58.0.11",
+    "expo-haptics": "^58.0.7",
+    "expo-intent-launcher": "~58.0.3",
+    "expo-linear-gradient": "~58.0.3",
+    "expo-linking": "~58.0.16",
+    "expo-local-authentication": "^58.0.2",
+    "expo-router": "~58.1.0",
+    "expo-speech": "~58.0.3",
+    "expo-speech-recognition": "^58.0.1",
+    "expo-splash-screen": "~58.0.13",
+    "expo-status-bar": "~58.0.4",
+    "expo-symbols": "~58.0.4",
+    "expo-updates": "~58.0.21",
+    "expo-web-browser": "~58.1.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-keyboard-controller": "1.22.7",
+    "react-native-reanimated": "4.7.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-web": "~0.21.4",
+    "react-native-webrtc": "155.0.1",
+    "react-native-worklets": "0.13.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "react-test-renderer": "19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "private": true,
+  "packageManager": "pnpm@11.20.0",
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

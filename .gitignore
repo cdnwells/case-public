@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradle
+.gradle/
+
+# Android build
+**/android/build/
+
+# Build
+*.log
+.logs/
+hub/data/
+
+# package-lock
+package-lock.json
+
+# Local secrets and release artifacts
+.env*
+!.env.production.example
+.dev.vars*
+.wrangler/
+*.keystore
+*.jks
+*.pem
+*.key
+*.p12
+*.apk
+*.aab
+*.wav
+*.m4a
+*.mp3
+*.gif
+credentials.json
+google-services.json
+/android/android/
+/android/ios/
